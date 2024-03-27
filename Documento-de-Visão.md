@@ -2,7 +2,7 @@
 ## 1.1 Propósito
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
 ## 1.2 Escopo
-Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da entrega e posse das chaves em uma instituição de ensino.
+Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da entrega e posse das chaves do IFPI.
 
 A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
 
