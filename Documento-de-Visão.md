@@ -22,3 +22,15 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |**que afeta**	 |Servidores,alunos,professores.|                           
 |**cujo impacto é**	 |a limpeza dos laborátorios,aulas.|
 |**e uma boa solução seria**|Uma aplicação web para o cadastro das entregas e posse das chaves.|
+
+
+## 2.3 Instrução de posição do produto
+|Para|o corpo docente e responsáveis|
+--------------|------------------------------------------------------------------------------------------------------------------------------|
+|**que**           |  necessitam de uma ferramenta para o controle da vida acadêmica dos alunos|
+|**o(a)**          |  Escola X é uma aplicação web                                             |
+|**que**           |  faz o controle e informatiza a vida acadêmica dos alunos                 | 
+|**diferente do**  |  método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos|
+|**nosso produto** |  é um alternativa gratuita e funcional para o problema existente.                  |
+
+
