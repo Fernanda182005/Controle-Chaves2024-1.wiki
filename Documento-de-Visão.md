@@ -1,6 +1,6 @@
 # 1 Introdução
 ## 1.1 Propósito
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução do controle das chaves do IFPI.
 ## 1.2 Escopo
 Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da entrega e posse das chaves do IFPI.
 
@@ -27,7 +27,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 ## 2.3 Instrução de posição do produto
 |Para|o corpo docente e responsáveis|
 --------------|------------------------------------------------------------------------------------------------------------------------------|
-|**que**           |  necessitam de uma ferramenta para o controle da vida acadêmica dos alunos|
+|**que**           |  necessitam de uma ferramenta para o controle das chaves|
 |**o(a)**          |  Escola X é uma aplicação web                                             |
 |**que**           |  faz o controle e informatiza a vida acadêmica dos alunos                 | 
 |**diferente do**  |  método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos|
@@ -36,8 +36,20 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 # 3 Descrições da parte interessada
 ## 3.1 Resumo da parte interessada
 
-|Nome                           | 	              Descrição 	                 |Responsabilidade                              |
---------------------------------|-------------------------------------------------------------------------------------------------------|
-|**Equipe de desenvolvimento**  |Estudantes do IFPI Campus Angical|                      | Desenvolver e Implementar o software.        |
+|Nome|  Descrição  |Responsabilidade |
+-------|-------------------------|-------------------------------------------------------------------------------------------------------|
+|**Equipe de desenvolvimento**  |Estudantes do IFPI Campus Angical.                       | Desenvolver e Implementar o software.        |
 |**Equipe de Gestão de Projeto**|Estudantes do IFPI Campus Angical da disciplina de APS .| Gerir o desenvolvimento do produto.          |
-|**Servidores/Alunos**          |  Centro do IFPI 01 do Gama.|                           |  Disponibilizar informações sobre os alunos. |
+|**Servidores/Alunos**          |  Do  IFPI Campus Angical.                           |  Disponibilizar informações sobre os alunos. |
+
+## 3.2 Principais necessidades da parte interessada
+|Necessidade| 	Prioridade |	Interesses 	|Solução atual 	|Solução proposta|
+|--------------------------|-------------------|------------------------|-----------------------|------------------------------------------|
+|**Gerir a vida acadêmica dos alunos.**|Alta|Manter o controle diário de entrada/saída das chaves|Método ineficiente, não temos controle das chaves|Exercer uma gerência sobre as chaves|
+|**Monitorar os responsáveis.**|Alta|Informar aos responsáveis sobre|Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não |Os responsáveis receberão um SMS informando a entrada e saída do aluno, além de uma plataforma |
+|**Servidores**|dentificar a posse da chave| Transferir posse de chaves|Autorizar entrega de chaves |Validar autorização |
+|**Alunos**|Identificar a posse da chave|Solicitar Autorização |Transferir posse de chaves (ALUNOS AUTORIZADOS)|
+
+# 4 Visão geral do produto
+## 4.1 Perspectiva do Produto
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.
