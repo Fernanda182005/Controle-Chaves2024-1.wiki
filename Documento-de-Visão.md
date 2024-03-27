@@ -33,4 +33,11 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |**diferente do**  |  método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos|
 |**nosso produto** |  é um alternativa gratuita e funcional para o problema existente.                  |
 
+# 3 Descrições da parte interessada
+## 3.1 Resumo da parte interessada
 
+|Nome                           | 	              Descrição 	                 |Responsabilidade                              |
+--------------------------------|-------------------------------------------------------------------------------------------------------|
+|**Equipe de desenvolvimento**  |Estudantes do IFPI Campus Angical|                      | Desenvolver e Implementar o software.        |
+|**Equipe de Gestão de Projeto**|Estudantes do IFPI Campus Angical da disciplina de APS .| Gerir o desenvolvimento do produto.          |
+|**Servidores/Alunos**          |  Centro do IFPI 01 do Gama.|                           |  Disponibilizar informações sobre os alunos. |
