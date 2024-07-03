@@ -19,3 +19,10 @@ Ator |Descrição
 |Servidor|Docentes e Técnicos Administrativos.|
 |Vigilantes|Perfil responsável por gerenciar posse das chaves.|
 
+## 2.2 Descrições de Casos de Uso
+Caso de uso|Descrição|
+|----------|----------|
+|UC01 - Manter alunos|	Criar, alterar ou deletar um aluno.|
+
+
+
