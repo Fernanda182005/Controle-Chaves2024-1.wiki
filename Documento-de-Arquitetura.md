@@ -26,7 +26,7 @@ Caso de uso|Descrição|
 |Consultar a posse da chave|Consultar com quem está a chave.|
 |Cadastrar posse da chave.|Para registrar com quem está a chave.|
 | Retirar  posse da chave|Registrar a entrega da chave.|
-|Manter a chave|cadastar e alterar os dados das chaves.|
+|Manter a chave|Cadastar e alterar os dados das chaves.|
 |Autorizar posse da chave|Autorizar a liberação da chave.|
-|Transferir posse da chave|fazer a transferência para outro usuario.|
+|Transferir posse da chave|Fazer a transferência para outro usuario.|
 
