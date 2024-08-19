@@ -30,3 +30,19 @@ Caso de uso|Descrição|
 |Autorizar posse da chave|Autorizar a liberação da chave.|
 |Transferir posse da chave|Fazer a transferência para outro usuario.|
 
+# 3. Visão Lógica
+## 3.1 Classes
+![Diagramas de Classes - versao2 drawio]
+![Diagrama APS drawio](https://github.com/user-attachments/assets/20fa18f2-0b73-43f2-b9cf-c235847be50f)
+
+### 3.2 Colaboração entre Classes
+* O objetivo deste tópico é apresentar as principais colaboração entre as classes para executar suas funções dentro do sistema.
+
+
+## ## 3.2.1 Cartão CRC
+
+
+
+
+### 3.2.2 Lógica das Responsabilidades
+
