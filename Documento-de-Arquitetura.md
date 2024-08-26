@@ -59,6 +59,6 @@ Caso de uso|Descrição|
 
 
 **Responsabilidades**: devolver() - Retirar a posse de uma chave de um usuario.
-- Verificar a chave.
+- Verificar a chave informada.
 - Cadastrar a data de devolução da chave.
 - Mudar a chave para disponivel.
