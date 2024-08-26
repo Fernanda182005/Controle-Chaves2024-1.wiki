@@ -41,8 +41,11 @@ Caso de uso|Descrição|
 
 ## ## 3.2.1 Cartão CRC
 
+![APS](https://github.com/user-attachments/assets/8fbecff5-abf4-4cd7-9c38-3654f0d7fa71)
 
 
 
 ### 3.2.2 Lógica das Responsabilidades
+**Classes: Posse
+**Responsabilidades**: cadastrar() - Cadastrar a posse de uma chave
 
