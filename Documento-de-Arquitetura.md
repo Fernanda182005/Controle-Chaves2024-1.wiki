@@ -56,3 +56,9 @@ Caso de uso|Descrição|
 - Verificar se o usuario tem autorização.
 - Add data de entrega da chave.
 - Mudar a Chave para indisponível.
+
+
+**Responsabilidades**: devolver() - Retirar a posse de uma chave de um usuario.
+- Verificar a chave.
+- Cadastrar a data de devolução da chave.
+- Mudar a chave para disponivel.
