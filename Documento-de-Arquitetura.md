@@ -46,6 +46,13 @@ Caso de uso|Descrição|
 
 
 ### 3.2.2 Lógica das Responsabilidades
-**Classes: Posse
-**Responsabilidades**: cadastrar() - Cadastrar a posse de uma chave
-
+**Classes**: Posse
+**Responsabilidades**: cadastrar() - Cadastrar a posse de uma chave de uma chave.
+- Verificar se o usuario existe. 
+- Criar um objeto usuario com a matricula passada. 
+- Verificar se a chave(codígo) existe.
+- Criar objeto chave.
+- Verificar se a chave está disponível.
+- Verificar se o usuario tem autorização.
+- Add data de entrega da chave.
+- Mudar a Chave para indisponível.
