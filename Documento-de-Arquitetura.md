@@ -74,8 +74,18 @@ Caso de uso|Descrição|
 
 
 **Responsabilidades**: emAberto() - Listar todas as chaves devolvidas.
+- Filtrar as posses que não tem data de devolução registradas.
+- Mostrar as posses em aberto.
+
 
 **Responsabilidades**: notificar() - Gerar notificação para todos os usuários que não devolveram as chaves.
+- Mostrar todas as posses em aberto.
+- Notificar os usuaŕios sobre a devolução da chave.
+
 
 **Responsabilidades**: transferir() - Transferir a posse de uma chave para outro usuário.
+- Certifique-se que a chave está sobre a posse do usuário.
+- Garantir a tranferencia posse da chave para o usuário. 
+- Alterar a posse da chave para o novo usuário.
+- Notificar o novo usuário sobre a trnsferencia da chave.
 
