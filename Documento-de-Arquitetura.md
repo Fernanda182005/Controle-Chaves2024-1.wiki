@@ -54,11 +54,28 @@ Caso de uso|Descrição|
 - Criar objeto chave.
 - Verificar se a chave está disponível.
 - Verificar se o usuario tem autorização.
+- Validar usuario com senha.
 - Add data de entrega da chave.
 - Mudar a Chave para indisponível.
+
 
 
 **Responsabilidades**: devolver() - Retirar a posse de uma chave de um usuario.
 - Verificar a chave informada.
 - Cadastrar a data de devolução da chave.
 - Mudar a chave para disponivel.
+
+
+**Responsabilidades**: pesquisar() - Pesquisar a posse de uma chave.
+- Se uma chave foi informada, verificar se a chave existe.
+- Exibir  os dados do Usuário que esta com a chave.
+- Caso contrário, se um usuário for informado, verificar se esse usuário existe.
+- Exibir os dados da chave que está de posse do usuário.
+
+
+**Responsabilidades**: emAberto() - Listar todas as chaves devolvidas.
+
+**Responsabilidades**: notificar() - Gerar notificação para todos os usuários que não devolveram as chaves.
+
+**Responsabilidades**: transferir() - Transferir a posse de uma chave para outro usuário.
+
