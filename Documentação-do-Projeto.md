@@ -1,4 +1,4 @@
-<img src=""alt=""width="200"/>
+<img src="https://github.com/user-attachments/assets/c34cd21c-f01e-482e-83e5-846a3fe9ce64" alt="chave.jp" width="280"/>
 
  # Controle de Posse de Chaves
 # Levantamento de Requisitos
