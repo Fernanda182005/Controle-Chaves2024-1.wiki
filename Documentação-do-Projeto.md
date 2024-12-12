@@ -22,5 +22,4 @@
 |Cruz Sthefanny|Front-end|
 Visão Geral do Produto	
 Visão Geral do Produto	
-
-### * uhg88y
+* ###  uhg88y
